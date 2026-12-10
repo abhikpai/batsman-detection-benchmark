@@ -44,29 +44,6 @@ The images are shared on request for non-commercial research, because the frames
 
 All configurations are evaluated on the test split with the same COCO scoring code. The paper reports mAP@0.50:0.95, mAP@0.50 and mAP@0.75, and three localization measures at the confidence threshold tuned on the validation split: the share of strikers found (IoU of at least 0.5), found with a good fit (IoU of at least 0.75), and found with all four box edges within 5% of the box height. It also reports missed strikers and false detections, inference speed, and results on two independent datasets (Ahmad et al. and the PlayerTypeDetection dataset of Dihan et al.).
 
-## Citation
-
-If you use the dataset, please cite our paper and the CricShot10 dataset from which the frames are taken:
-
-```bibtex
-@article{kumar2026batsman,
-  title   = {Benchmarking Object Detectors for Batsman Localization in Cricket Broadcast Images},
-  author  = {Kumar, Sarvesh and Laalenthika, Konthalapalli and Suares, Sweedle and Pai, Abhilash K},
-  journal = {Under review},
-  year    = {2026}
-}
-
-@article{sen2021cricshotclassify,
-  title   = {CricShotClassify: An Approach to Classifying Batting Shots from Cricket Videos Using a Convolutional Neural Network and Gated Recurrent Unit},
-  author  = {Sen, Anik and Deb, Kaushik and Dhar, Pranab Kumar and Koshiba, Takeshi},
-  journal = {Sensors},
-  volume  = {21},
-  number  = {8},
-  pages   = {2846},
-  year    = {2021},
-  doi     = {10.3390/s21082846}
-}
-```
 
 ## Licence
 
