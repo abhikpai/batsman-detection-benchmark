@@ -1,0 +1,13 @@
+Copyright (c) 2026 Sarvesh Kumar, Konthalapalli Laalenthika, Sweedle Suares, Abhilash K Pai
+
+The sample images, the split list (dataset/video_split.csv) and the annotations
+in this repository are licensed under the Creative Commons
+Attribution-NonCommercial 4.0 International License (CC BY-NC 4.0).
+
+You may share and adapt this material for non-commercial purposes, provided
+that you give appropriate credit and indicate if changes were made.
+Full licence text: https://creativecommons.org/licenses/by-nc/4.0/legalcode
+
+The video frames are taken from the CricShot10 dataset (Sen et al., Sensors,
+2021) and remain subject to its terms and to the rights of the original
+broadcasters.

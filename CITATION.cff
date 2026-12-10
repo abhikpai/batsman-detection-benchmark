@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite the paper below."
+title: "Benchmarking Object Detectors for Batsman Localization in Cricket Broadcast Images"
+authors:
+  - family-names: Kumar
+    given-names: Sarvesh
+  - family-names: Laalenthika
+    given-names: Konthalapalli
+  - family-names: Suares
+    given-names: Sweedle
+  - family-names: Pai
+    given-names: Abhilash K
+license: CC-BY-NC-4.0
+type: dataset
+preferred-citation:
+  type: article
+  title: "Benchmarking Object Detectors for Batsman Localization in Cricket Broadcast Images"
+  authors:
+    - family-names: Kumar
+      given-names: Sarvesh
+    - family-names: Laalenthika
+      given-names: Konthalapalli
+    - family-names: Suares
+      given-names: Sweedle
+    - family-names: Pai
+      given-names: Abhilash K
+  journal: "Under review"
+  year: 2026
